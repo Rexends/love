@@ -1,0 +1,87 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(135deg, #FDE2E4, #E2F0CB, #E0BBE4);
+    font-family: 'Cormorant Garamond', serif;
+}
+
+header {
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+h1 {
+  font-family: 'Playfair Display', serif;
+  color: #c96077;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+p {
+  font-size: 20px;
+  line-height: 1.8;
+  color: #4A4E69;
+}
+
+button {
+    padding: 10px 25px;
+    border-radius: 20px;
+    border: 3px solid #ff81b6;
+    background: #fabcd6;
+    color: #4A4E69;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.3s ease;
+    
+}
+
+button:hover {
+    background: #E0BBE4;
+    transform: scale(1.05);
+}
+
+.destacado {
+  color: #B56576;
+  font-weight: 800;
+  font-style: italic;
+}
+img{
+    width: 95%;
+    height: 95%;
+    border-radius: 25px;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.carta {
+    background: #FFF8F0;
+    max-width: 700px;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    margin-top: 20px;
+    margin-bottom: 35px;
+    text-align: left;
+    animation: aparecer 1s ease;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
